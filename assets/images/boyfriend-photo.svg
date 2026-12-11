@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-labelledby="title description">
+  <title id="title">Replace this picture with your favorite photo</title>
+  <desc id="description">A soft pastel illustration placeholder with a little heart.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d5e9eb"/>
+      <stop offset=".58" stop-color="#f2d2d6"/>
+      <stop offset="1" stop-color="#efdfca"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#fff5df" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fff5df" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="760" fill="url(#sky)"/>
+  <circle cx="298" cy="299" r="205" fill="url(#glow)"/>
+  <circle cx="116" cy="187" r="14" fill="#fff7ec" opacity=".8"/>
+  <circle cx="468" cy="267" r="9" fill="#fff7ec" opacity=".8"/>
+  <path d="M75 760c15-155 91-245 225-245s211 90 225 245" fill="#718caf" opacity=".83"/>
+  <ellipse cx="300" cy="347" rx="131" ry="153" fill="#f3d1bb"/>
+  <path d="M169 355c-3-135 52-209 150-207 94 2 154 66 137 192-19-19-31-54-35-96-53 53-126 71-236 74-1 16-6 28-16 37z" fill="#735761"/>
+  <path d="M170 341c-23 23-25 79-2 91 19 11 34-18 33-46zm276 0c23 23 25 79 2 91-19 11-34-18-33-46z" fill="#f3d1bb"/>
+  <ellipse cx="252" cy="366" rx="8" ry="12" fill="#433749"/>
+  <ellipse cx="349" cy="366" rx="8" ry="12" fill="#433749"/>
+  <ellipse cx="219" cy="402" rx="23" ry="11" fill="#e99ea6" opacity=".6"/>
+  <ellipse cx="382" cy="402" rx="23" ry="11" fill="#e99ea6" opacity=".6"/>
+  <path d="M279 422q21 19 42 0" fill="none" stroke="#925e6c" stroke-linecap="round" stroke-width="5"/>
+  <path d="M278 464q22 15 44 0" fill="none" stroke="#d19587" stroke-linecap="round" stroke-width="4" opacity=".65"/>
+  <path d="M270 587c-47-21-76-51-72-93 5-49 61-71 102-23 41-48 97-26 102 23 4 42-25 72-72 93l-30 20z" fill="#f5bdd0" opacity=".89"/>
+  <path d="M300 598c-31-25-57-46-57-69 0-28 35-41 57-10 22-31 57-18 57 10 0 23-26 44-57 69z" fill="#fff7ec"/>
+  <path d="M95 223c-25-40-7-68 20-65 25 3 27 37 2 70m386 148c-20-28-7-49 12-47 19 2 21 27 1 50" fill="#fff7ec" opacity=".63"/>
+</svg>
