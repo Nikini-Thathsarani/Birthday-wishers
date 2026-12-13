@@ -6,7 +6,7 @@ const PERSONALIZATION = {
   photo: "assets/images/boyfriend-photo.svg",
   giftMessages: [
     "A thousand tiny reasons I fell for you. Number one: your beautiful heart. ♡",
-    "Your very own rain check for one date night, planned by me. ✨",
+    "You is my biggiestt tresure what I own. ✨",
     "My biggest, warmest, forever kind of hug. Come collect it! ♡"
   ],
   letter: "Another year of you in this world is the loveliest gift. Thank you for every laugh, every little kindness, and all the ways you make ordinary days feel like home. I am so proud of the person you are and so lucky I get to love you. May this year bring you every good thing your heart is wishing for."
